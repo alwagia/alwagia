@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "KSL Futsal",
+    "location": "Kuala Lumpur",
+    "sports": ["Futsal", "Badminton"],
+    "amenities": ["Parking", "Restrooms", "Shower"]
+  },
+  {
+    "id": 2,
+    "name": "Sports Arena",
+    "location": "Petaling Jaya",
+    "sports": ["Badminton", "Basketball"],
+    "amenities": ["Parking", "Restrooms", "Shower", "Cafe"]
+  },
+  {
+    "id": 3,
+    "name": "The Challenger",
+    "location": "Subang Jaya",
+    "sports": ["Basketball", "Futsal"],
+    "amenities": ["Parking", "Restrooms"]
+  }
+]
