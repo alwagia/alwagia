@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Friendly Futsal Match",
+    "venue": "KSL Futsal",
+    "sport": "Futsal",
+    "host": {
+      "name": "John Doe",
+      "avatar": "https://github.com/shadcn.png"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Badminton Doubles",
+    "venue": "Sports Arena",
+    "sport": "Badminton",
+    "host": {
+      "name": "Jane Smith",
+      "avatar": "https://github.com/shadcn.png"
+    }
+  }
+]
