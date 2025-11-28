@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: courtsite-clone-frontend
+    env: static
+    staticPublishPath: ./dist
+    build:
+      - pnpm install
+      - pnpm build
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: courtsite-clone-backend
+          property: url
+
+  - type: web
+    name: courtsite-clone-backend
+    env: node
+    plan: free
+    region: oregon
+    build:
+      - cd server
+      - pnpm install
+    start:
+      - cd server
+      - node index.js
